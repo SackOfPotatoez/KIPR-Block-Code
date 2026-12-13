@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>KIPR Block Coder</title>
+		<link rel="stylesheet" href="css/style.css">
+		<script src="https://unpkg.com/blockly/blockly.min.js"></script>
+
+		<!-- Import JetBrains Mono, the best font. -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+	</head>
+	<body>
+		<header>
+			<span>KIPR Block Coder - v1.0.0 Beta</span>
+			<div>
+				<button id="saveButton">Save</button>
+				<button id="loadButton">Load</button>
+				<button id="themeToggle">Night mode</button>
+			</div>
+		</header>
+		<input type="file" id="loadInput" accept=".json" hidden>		<div id="layout">
+			<div id="blocklyDiv"></div>
+			<div id="codePanel">
+				<button id="copyButton">Copy Code</button>
+				<pre id="codeOutput"></pre>
+			</div>
+		</div>
+		<!-- Source all files. Order is important! -->
+		<script src="js/blocks.js"></script>
+		<script src="js/toolbox.js"></script>
+		<script src="js/generators.js"></script>
+		<script src="js/app.js"></script>
+	</body>
+</html>
