@@ -1,0 +1,110 @@
+body {
+	margin: 0;
+	font-family: "JetBrains Mono", monospace;
+}
+header {
+	background: #1f2a44;
+	color: white;
+	padding: 12px 20px;
+	font-size: 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+}
+#layout {
+	display: flex;
+}
+#blocklyDiv {
+	flex: 1;
+	height: calc(100vh - 48px);
+}
+#codePanel {
+	width: 380px;
+	height: calc(100vh - 48px);
+	display: flex;
+	flex-direction: column;
+	background: #f4f4f4;
+	border-left: 1px solid #ccc;
+}
+#codeOutput {
+	flex: 1;
+	margin: 0;
+	padding: 12px;
+	box-sizing: border-box;
+	overflow: auto;
+	font-family: inherit;
+	font-size: 13px;
+	color: #1e1e1e;
+}
+#copyButton {
+	align-self: flex-start;
+	margin: 8px 12px 0;
+	padding: 6px 12px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+}
+#themeToggle, #saveButton, #loadButton, #copyButton {
+	padding: 6px 12px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	background: var(--button-bg);
+	color: var(--button-text);
+	font-family: inherit;
+	font-size: 16px;
+	transition: background 0.2s;
+}
+#themeToggle:hover, #saveButton:hover, #loadButton:hover, #copyButton:hover {
+	background: var(--button-hover);
+}
+:root {
+	--button-bg: #3b6fd4;
+	--button-text: #ffffff;
+	--button-hover: #2f5bb5;
+}
+body.dark {
+	--button-bg: #4a5f9a;
+	--button-text: #ffffff;
+	--button-hover: #5f76b8;
+}
+header div {
+	display: flex;
+	gap: 8px;
+}
+body.dark #codePanel {
+	background: #1e1e1e;
+	border-left-color: #333;
+}
+body.dark #codeOutput {
+	color: #d4d4d4;
+}
+body.dark #codeOutput {
+	background: #1e1e1e;
+	color: #d4d4d4;
+	border-left-color: #333;
+}
+.blocklyToolboxCategory .blocklyToolboxCategoryLabel {
+	font-family: "JetBrains Mono", monospace;
+	font-size: 16px;
+	font-weight: 600;
+}
+.blocklyTooltipDiv {
+	font-family: "JetBrains Mono", monospace;
+	font-size: 14px;
+	background-color: #1f2a44;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	padding: 6px 10px;
+}
+#themeToggle {
+	padding: 6px 12px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+}
+body.dark header {
+	background: #0f1524;
+}
