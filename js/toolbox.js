@@ -68,18 +68,38 @@ const toolbox = {
 			},
 		] },
 
-
-		{ kind: 'category', name: 'Timing', colour: TIME_COLOUR, contents: [
-			{ kind: 'block', type: 'kipr_wait',
+		{ kind: 'category', name: 'Drivetrain', colour: DRIVETRAIN_COLOUR, contents: [
+			{ kind: 'block', type: 'drivetrain_create',
 				inputs: {
-					TIME: { shadow: { type: '.time', fields: { NUM: 1000 } } },
+					TL: { shadow: { type: '.port', fields: { NUM: 0 } } },
+					TR: { shadow: { type: '.port', fields: { NUM: 0 } } },
+					BL: { shadow: { type: '.port', fields: { NUM: 0 } } },
+					BR: { shadow: { type: '.port', fields: { NUM: 0 } } },
 				}
 			},
-			{ kind: 'block', type: 'kipr_timed_stop',
+		] },
+
+
+		{ kind: 'category', name: 'Logic', colour: LOGIC_COLOUR, contents: [
+			{ kind: 'block', type: 'if' },
+			{ kind: 'block', type: 'if_else' },
+			{ kind: 'block', type: 'while' },
+			{ kind: 'block', type: 'for',
 				inputs: {
-					TIME: { shadow: { type: '.time', fields: { NUM: 120 } } },
+					FROM: num(0),
+					TO: num(10),
+					BY: num(1)
 				}
-			}
+			},
+			{ kind: 'block', type: 'compare',
+				inputs: {
+					A: num(0),
+					B: num(0)
+				}
+			},
+			{ kind: 'block', type: 'and_or' },
+			{ kind: 'block', type: 'not' },
+			{ kind: 'block', type: 'boolean' }
 		] },
 
 
@@ -106,26 +126,17 @@ const toolbox = {
 		] },
 
 
-		{ kind: 'category', name: 'Logic', colour: LOGIC_COLOUR, contents: [
-			{ kind: 'block', type: 'if' },
-			{ kind: 'block', type: 'if_else' },
-			{ kind: 'block', type: 'while' },
-			{ kind: 'block', type: 'for',
+		{ kind: 'category', name: 'Timing', colour: TIME_COLOUR, contents: [
+			{ kind: 'block', type: 'kipr_wait',
 				inputs: {
-					FROM: num(0),
-					TO: num(10),
-					BY: num(1)
+					TIME: { shadow: { type: '.time', fields: { NUM: 1000 } } },
 				}
 			},
-			{ kind: 'block', type: 'compare',
+			{ kind: 'block', type: 'kipr_timed_stop',
 				inputs: {
-					A: num(0),
-					B: num(0)
+					TIME: { shadow: { type: '.time', fields: { NUM: 120 } } },
 				}
-			},
-			{ kind: 'block', type: 'and_or' },
-			{ kind: 'block', type: 'not' },
-			{ kind: 'block', type: 'boolean' }
+			}
 		] },
 	]
 };
