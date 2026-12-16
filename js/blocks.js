@@ -3,14 +3,14 @@
 const EVENT_COLOUR = '#f5cd1d';
 const MOTOR_COLOUR = '#59a9d4';
 const SERVO_COLOUR = '#186ded';
+const DRIVETRAIN_COLOUR = '#5c13a1';
 const TIME_COLOUR = '#4eb53c';
-const LOGIC_COLOUR = '#9b59b6';
+const LOGIC_COLOUR = '#eda51f';
 const VARIABLE_COLOUR = '#e67e22';
 const THREADS_COLOUR = '#e62222';
 const SHADOW_COLOUR = '#5b68a6';
 
 Blockly.common.defineBlocksWithJsonArray([
-
 	// EVENTS
 	{
 		type: 'func_main',
@@ -173,82 +173,7 @@ Blockly.common.defineBlocksWithJsonArray([
 		tooltip: 'Position of servo (0 to 3).'
 	},
 
-	// TIMING
-	{
-		type: 'kipr_wait',
-		message0: 'wait %1 milliseconds',
-		args0: [
-			{ type: 'input_value', name: 'TIME', check: 'Number' },
-		],
-		previousStatement: null,
-		nextStatement: null,
-		colour: TIME_COLOUR,
-		tooltip: 'Temporarily pause the program.'
-	},
-	{
-		type: 'kipr_timed_stop',
-		message0: 'end program in %1 seconds',
-		args0: [
-			{ type: 'input_value', name: 'TIME', check: 'Number' },
-		],
-		previousStatement: null,
-		nextStatement: null,
-		colour: TIME_COLOUR,
-		tooltip: 'Ends the program after this amount of time.'
-	},
-
-	// VARIABLES
-	{
-		type: 'integer_declare',
-		message0: 'new integer %1 = %2',
-		args0: [
-			{ type: 'field_input', name: 'NAME', text: 'myVar' },
-			{ type: 'input_value', name: 'VALUE', check: 'Number' },
-		],
-		inputsInline: true,
-		previousStatement: null,
-		nextStatement: null,
-		colour: VARIABLE_COLOUR,
-		tooltip: 'Create a new integer with a name and starting value.'
-	},
-	{
-		type: 'integer_set',
-		message0: 'set integer %1 to %2',
-		args0: [
-			{ type: 'field_input', name: 'NAME', text: 'myVar' },
-			{ type: 'input_value', name: 'VALUE', check: 'Number' },
-		],
-		inputsInline: true,
-		previousStatement: null,
-		nextStatement: null,
-		colour: VARIABLE_COLOUR,
-		tooltip: 'Give a variable a new value.'
-	},
-	{
-		type: 'integer_increment',
-		message0: 'change integer %1 by %2',
-		args0: [
-			{ type: 'field_input', name: 'NAME', text: 'myVar' },
-			{ type: 'input_value', name: 'CHANGE', check: 'Number' },
-		],
-		inputsInline: true,
-		previousStatement: null,
-		nextStatement: null,
-		colour: VARIABLE_COLOUR,
-		tooltip: 'Add a number to an integer (use a negative number to subtract).'
-	},
-	{
-		type: 'var_ref',
-		message0: '%1',
-		args0: [
-			{ type: 'field_input', name: 'NAME', text: 'myVar' },
-		],
-		output: null,
-		colour: VARIABLE_COLOUR,
-		tooltip: 'The value stored in a variable.'
-	},
-
-// LOGIC
+	// LOGIC
 	{
 		type: 'if',
 		message0: 'if %1',
@@ -364,7 +289,82 @@ Blockly.common.defineBlocksWithJsonArray([
 		tooltip: 'True or false.'
 	},
 
-// SHADOWS
+	// VARIABLES
+	{
+		type: 'integer_declare',
+		message0: 'new integer %1 = %2',
+		args0: [
+			{ type: 'field_input', name: 'NAME', text: 'myVar' },
+			{ type: 'input_value', name: 'VALUE', check: 'Number' },
+		],
+		inputsInline: true,
+		previousStatement: null,
+		nextStatement: null,
+		colour: VARIABLE_COLOUR,
+		tooltip: 'Create a new integer with a name and starting value.'
+	},
+	{
+		type: 'integer_set',
+		message0: 'set integer %1 to %2',
+		args0: [
+			{ type: 'field_input', name: 'NAME', text: 'myVar' },
+			{ type: 'input_value', name: 'VALUE', check: 'Number' },
+		],
+		inputsInline: true,
+		previousStatement: null,
+		nextStatement: null,
+		colour: VARIABLE_COLOUR,
+		tooltip: 'Give a variable a new value.'
+	},
+	{
+		type: 'integer_increment',
+		message0: 'change integer %1 by %2',
+		args0: [
+			{ type: 'field_input', name: 'NAME', text: 'myVar' },
+			{ type: 'input_value', name: 'CHANGE', check: 'Number' },
+		],
+		inputsInline: true,
+		previousStatement: null,
+		nextStatement: null,
+		colour: VARIABLE_COLOUR,
+		tooltip: 'Add a number to an integer (use a negative number to subtract).'
+	},
+	{
+		type: 'var_ref',
+		message0: '%1',
+		args0: [
+			{ type: 'field_input', name: 'NAME', text: 'myVar' },
+		],
+		output: null,
+		colour: VARIABLE_COLOUR,
+		tooltip: 'The value stored in a variable.'
+	},
+
+	// TIMING
+	{
+		type: 'kipr_wait',
+		message0: 'wait %1 milliseconds',
+		args0: [
+			{ type: 'input_value', name: 'TIME', check: 'Number' },
+		],
+		previousStatement: null,
+		nextStatement: null,
+		colour: TIME_COLOUR,
+		tooltip: 'Temporarily pause the program.'
+	},
+	{
+		type: 'kipr_timed_stop',
+		message0: 'end program in %1 seconds',
+		args0: [
+			{ type: 'input_value', name: 'TIME', check: 'Number' },
+		],
+		previousStatement: null,
+		nextStatement: null,
+		colour: TIME_COLOUR,
+		tooltip: 'Ends the program after this amount of time.'
+	},
+
+	// SHADOWS
 	{
 		type: '.port',
 		message0: '%1',
@@ -394,6 +394,16 @@ Blockly.common.defineBlocksWithJsonArray([
 		output: 'Number',
 		colour: SHADOW_COLOUR,
 		tooltip: '0 to 2047'
+	},
+	{
+		type: '.drivetrain_port',
+		message0: '%1',
+		args0: [
+			{ type: 'field_number', name: 'NUM', value: 0, min: -3, max: 3, precision: 1 }
+		],
+		output: 'Number',
+		colour: SHADOW_COLOUR,
+		tooltip: '0 to 3'
 	},
 	{
 		type: '.time',
