@@ -68,18 +68,7 @@ const toolbox = {
 			},
 		] },
 
-		{ kind: 'category', name: 'Drivetrain', colour: DRIVETRAIN_COLOUR, contents: [
-			{ kind: 'block', type: 'drivetrain_create',
-				inputs: {
-					TL: { shadow: { type: '.port', fields: { NUM: 0 } } },
-					TR: { shadow: { type: '.port', fields: { NUM: 0 } } },
-					BL: { shadow: { type: '.port', fields: { NUM: 0 } } },
-					BR: { shadow: { type: '.port', fields: { NUM: 0 } } },
-				}
-			},
-		] },
-
-
+		
 		{ kind: 'category', name: 'Logic', colour: LOGIC_COLOUR, contents: [
 			{ kind: 'block', type: 'if' },
 			{ kind: 'block', type: 'if_else' },
