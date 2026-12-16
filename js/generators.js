@@ -110,31 +110,6 @@ cppGenerator.forBlock['kipr_servo_get'] = function (block, generator) {
 	return [`get_servo_position(${val(generator, block, 'PORT')})`, ORDER_ATOMIC];
 };
 
-// Timing
-cppGenerator.forBlock['kipr_wait'] = function (block, generator) {
-	return `msleep(${val(generator, block, 'TIME')});\n`;
-};
-cppGenerator.forBlock['kipr_timed_stop'] = function (block, generator) {
-	return `shut_down_in(${val(generator, block, 'TIME')});\n`;
-};
-
-// Variables
-cppGenerator.forBlock['integer_declare'] = function (block, generator) {
-	const name = block.getFieldValue('NAME');
-	return `int ${name} = ${val(generator, block, 'VALUE')};\n`;
-};
-cppGenerator.forBlock['integer_set'] = function (block, generator) {
-	const name = block.getFieldValue('NAME');
-	return `${name} = ${val(generator, block, 'VALUE')};\n`;
-};
-cppGenerator.forBlock['integer_increment'] = function (block, generator) {
-	const name = block.getFieldValue('NAME');
-	return `${name} += ${val(generator, block, 'CHANGE')};\n`;
-};
-cppGenerator.forBlock['var_ref'] = function (block, generator) {
-	return [block.getFieldValue('NAME'), ORDER_ATOMIC];
-};
-
 // Logic
 cppGenerator.forBlock['if'] = function (block, generator) {
 	const condition = bool(generator, block, 'CONDITION', ORDER_NONE);
@@ -158,7 +133,6 @@ cppGenerator.forBlock['for'] = function (block, generator) {
 	const to = val(generator, block, 'TO');
 	const by = generator.valueToCode(block, 'BY', ORDER_NONE) || '1';
 	const body = generator.statementToCode(block, 'DO');
-	// A negative step counts down, so it needs ">" instead of "<"
 	const compare = by.startsWith('-') ? '>' : '<';
 	return `for (int ${name} = ${from}; ${name} ${compare} ${to}; ${name} += ${by}) {\n${body}}\n`;
 };
@@ -182,4 +156,29 @@ cppGenerator.forBlock['not'] = function (block, generator) {
 };
 cppGenerator.forBlock['boolean'] = function (block, generator) {
 	return [block.getFieldValue('BOOL'), ORDER_ATOMIC];
+};
+
+// Variables
+cppGenerator.forBlock['integer_declare'] = function (block, generator) {
+	const name = block.getFieldValue('NAME');
+	return `int ${name} = ${val(generator, block, 'VALUE')};\n`;
+};
+cppGenerator.forBlock['integer_set'] = function (block, generator) {
+	const name = block.getFieldValue('NAME');
+	return `${name} = ${val(generator, block, 'VALUE')};\n`;
+};
+cppGenerator.forBlock['integer_increment'] = function (block, generator) {
+	const name = block.getFieldValue('NAME');
+	return `${name} += ${val(generator, block, 'CHANGE')};\n`;
+};
+cppGenerator.forBlock['var_ref'] = function (block, generator) {
+	return [block.getFieldValue('NAME'), ORDER_ATOMIC];
+};
+
+// Timing
+cppGenerator.forBlock['kipr_wait'] = function (block, generator) {
+	return `msleep(${val(generator, block, 'TIME')});\n`;
+};
+cppGenerator.forBlock['kipr_timed_stop'] = function (block, generator) {
+	return `shut_down_in(${val(generator, block, 'TIME')});\n`;
 };
