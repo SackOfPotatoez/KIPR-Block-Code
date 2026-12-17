@@ -231,7 +231,7 @@ Blockly.common.defineBlocksWithJsonArray([
 	},
 	{
 		type: 'drivetrain_turn',
-		message0: 'drive robot %1 at %2 speed for %3 ticks',
+		message0: 'turn robot %1 at %2 speed for %3 ticks',
 		args0: [
 			{ type: 'field_dropdown', name: 'DIR', options: [['left', '-1'], ['right', '1']] },
 			{ type: 'input_value', name: 'SPEED', check: 'Number' },
