@@ -118,13 +118,13 @@ cppGenerator.forBlock['drivetrain_create_2'] = function (block, generator) {
 	let code =
 `const int DRIVE_PORTS[2] = {${ports.join(', ')}};
 const int DRIVE_DIRS[2] = {${dirs.join(', ')}};
-int DRIVE(int DIR, int SPD, int DLT) {
+void DRIVE(int DIR, int SPD, int DLT) {
     mrp(DRIVE_PORTS[0], SPD, DLT * DRIVE_DIRS[0] * DIR);
     mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1] * DIR);
     bmd(DRIVE_PORTS[0]);
     bmd(DRIVE_PORTS[1]);
 }
-int TURN(int DIR, int SPD, int DLT) {
+void TURN(int DIR, int SPD, int DLT) {
     if (DIR == -1) {
         mrp(DRIVE_PORTS[0], SPD, DLT * DRIVE_DIRS[0] * -1);
         mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1]);
@@ -148,7 +148,7 @@ cppGenerator.forBlock['drivetrain_create_4'] = function (block, generator) {
 	let code =
 `const int DRIVE_PORTS[4] = {${ports.join(', ')}};
 const int DRIVE_DIRS[4] = {${dirs.join(', ')}};
-int DRIVE(int DIR, int SPD, int DLT) {
+void DRIVE(int DIR, int SPD, int DLT) {
     mrp(DRIVE_PORTS[0], SPD, DLT * DRIVE_DIRS[0] * DIR);
     mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1] * DIR);
     mrp(DRIVE_PORTS[2], SPD, DLT * DRIVE_DIRS[2] * DIR);
@@ -158,7 +158,7 @@ int DRIVE(int DIR, int SPD, int DLT) {
     bmd(DRIVE_PORTS[2]);
     bmd(DRIVE_PORTS[3]);
 }
-int TURN(int DIR, int SPD, int DLT) {
+void TURN(int DIR, int SPD, int DLT) {
     if (DIR == -1) {
         mrp(DRIVE_PORTS[0], SPD, DLT * DRIVE_DIRS[0] * -1);
         mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1] * -1);
