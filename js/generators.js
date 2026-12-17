@@ -161,8 +161,8 @@ void DRIVE(int DIR, int SPD, int DLT) {
 void TURN(int DIR, int SPD, int DLT) {
     if (DIR == -1) {
         mrp(DRIVE_PORTS[0], SPD, DLT * DRIVE_DIRS[0] * -1);
-        mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1] * -1);
-        mrp(DRIVE_PORTS[2], SPD, DLT * DRIVE_DIRS[2]);
+        mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1]);
+        mrp(DRIVE_PORTS[2], SPD, DLT * DRIVE_DIRS[2] * -1);
         mrp(DRIVE_PORTS[3], SPD, DLT * DRIVE_DIRS[3]);
         bmd(DRIVE_PORTS[0]);
         bmd(DRIVE_PORTS[1]);
@@ -170,8 +170,8 @@ void TURN(int DIR, int SPD, int DLT) {
         bmd(DRIVE_PORTS[3]);
     } else {
         mrp(DRIVE_PORTS[0], SPD, DLT * DRIVE_DIRS[0]);
-        mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1]);
-        mrp(DRIVE_PORTS[2], SPD, DLT * DRIVE_DIRS[2] * -1);
+        mrp(DRIVE_PORTS[1], SPD, DLT * DRIVE_DIRS[1] * -1);
+        mrp(DRIVE_PORTS[2], SPD, DLT * DRIVE_DIRS[2]);
         mrp(DRIVE_PORTS[3], SPD, DLT * DRIVE_DIRS[3] * -1);
         bmd(DRIVE_PORTS[0]);
         bmd(DRIVE_PORTS[1]);
