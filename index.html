@@ -5,8 +5,6 @@
 		<title>KIPR Block Coder</title>
 		<link rel="stylesheet" href="css/style.css">
 		<script src="https://unpkg.com/blockly/blockly.min.js"></script>
-
-		<!-- Import JetBrains Mono, the best font. -->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
@@ -20,14 +18,14 @@
 				<button id="themeToggle">Night mode</button>
 			</div>
 		</header>
-		<input type="file" id="loadInput" accept=".json" hidden>		<div id="layout">
+		<input type="file" id="loadInput" accept=".json" hidden>
+		<div id="layout">
 			<div id="blocklyDiv"></div>
 			<div id="codePanel">
 				<button id="copyButton">Copy Code</button>
 				<pre id="codeOutput"></pre>
 			</div>
 		</div>
-		<!-- Source all files. Order is important! -->
 		<script src="js/blocks.js"></script>
 		<script src="js/toolbox.js"></script>
 		<script src="js/generators.js"></script>
