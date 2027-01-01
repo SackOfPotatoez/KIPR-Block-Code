@@ -12,7 +12,7 @@ Converts blocks into C++ code for the KISS Institute for Practical Robotics Wall
 * [Timing](#timing)
 
 # Events
-![when program starts](img/when-program-starts.png
+![when program starts](img/when-program-starts.png)
 # Motors
 
 # Servos
