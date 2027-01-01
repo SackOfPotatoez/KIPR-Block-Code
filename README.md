@@ -1,5 +1,5 @@
 # KIPR Block Code
-
+Converts blocks into C++ code for the KISS Institute for Practical Robotics Wallaby.
 ## Navigation
 * [Events](#events)
 * [Motors](#motors)
