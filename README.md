@@ -1,4 +1,6 @@
-# Navigation
+# KIPR Block Code
+
+## Navigation
 * [Events](#events)
 * [Motors](#motors)
 * [Servos](#servos)
