@@ -1,5 +1,5 @@
 # Navigation
-* Events
+* [Events](#events)
 * Motors
 * Servos
 * Drivetrain
