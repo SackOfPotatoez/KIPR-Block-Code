@@ -1,11 +1,11 @@
 # Navigation
 * [Events](#events)
-* Motors
-* Servos
-* Drivetrain
-* Logic
-* Variables
-* Timing
+* [Motors](#motors)
+* [Servos](#servos)
+* [Drivetrain](#drivetrain)
+* [Logic](#logic)
+* [Variables](#variables)
+* [Timing](#timing)
 
 # Events
 
