@@ -82,11 +82,69 @@ continues the loop. skip to the next step sooner.
 ![](img/motors/check-if-motor-0-is-done.png)
 
 # Servos
+* ## enable all servos
+![](img/servos/enable-all-servos.png)
+
+* ## disable all servos
+![](img/servos/disable-all-servos.png)
+
+* ## set servo 0 to 0
+![](img/servos/set-servo-0-to-0.png)
+
+* ## get position of servo 0
+![](img/servos/get-position-of-servo-0.png)
 
 # Drivetrain
+* ## 2-wheel drivetrain
+![](img/drivetrain/2-wheel-drivetrain.png)
+
+* ## 4-wheel drivetrain
+![](img/drivetrain/4-wheel-drivetrain.png)
+
+* ## drive robot
+![](img/drivetrain/drive-robot.png)
+
+* ## turn robot
+![](img/drivetrain/turn-robot.png)
 
 # Logic
+* ## if
+![](img/logic/if.png)
+
+* ## if else
+![](img/logic/if-else.png)
+
+* ## while
+![](img/logic/while.png)
+
+* ## for
+![](img/logic/for.png)
+
+* ## compare
+![](img/logic/compare.png)
+
+* ## and or
+![](img/logic/and-or.png)
+
+* ## not
+![](img/logic/not.png)
+
+* ## true false
+![](img/logic/boolean.png)
 
 # Variables
+* ## new integer myVar = 0
+![](img/variables/var-new.png)
+
+* ## set integer myVar to 0
+![](img/variables/var-set.png)
+
+* ## change integer myVar by 1
+![](img/variables/var-change.png)
+
+* ## myVar
+![](img/variables/var-new.png)
 
 # Timing
+* ## myVar
+![](img/variables/var-new.png)
