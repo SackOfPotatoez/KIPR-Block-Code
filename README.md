@@ -15,25 +15,25 @@ Converts blocks into C++ code for the KISS Institute for Practical Robotics Wall
 * ## when program starts
 ![](img/events/when-program-starts.png)
 
-  ## function myFunc, return integer
+* ## function myFunc, return integer
 ![](img/events/create-func.png)
 
-  ## call function myFunc
+* ## call function myFunc
 ![when program starts](img/events/call-function-myFunc.png)
 
-  ## declare global variables
+* ## declare global variables
 ![when program starts](img/events/declare-global-variables.png)
 
-  ## return
+* ## return
 ![when program starts](img/events/return.png)
 
-  ## return 0
+* ## return 0
 ![when program starts](img/events/return-0.png)
 
-  ## break
+* ## break
 ![when program starts](img/events/break.png)
 
-  ## continue
+* ## continue
 ![when program starts](img/events/continue.png)
 
 # Motors
