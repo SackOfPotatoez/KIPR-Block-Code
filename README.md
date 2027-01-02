@@ -143,7 +143,7 @@ continues the loop. skip to the next step sooner.
 ![](img/variables/var-change.png)
 
 * ## myVar
-![](img/variables/var-new.png)
+![](img/variables/var.png)
 
 # Timing
 * ## myVar
