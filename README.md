@@ -5,7 +5,7 @@ Converts blocks into C++ code for the KISS Institute for Practical Robotics Wall
 ## Navigation
 **CLICK ON IT**
 ![](img/navigation.png)
-**CLICK ON IT**
+tl;dr  ->  **CLICK ON IT**
 
 # Events
 * ## when program starts
