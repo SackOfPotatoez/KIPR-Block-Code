@@ -3,13 +3,9 @@ Converts blocks into C++ code for the KISS Institute for Practical Robotics Wall
 
 ![](img/website.png)
 ## Navigation
-* [Events](#events)
-* [Motors](#motors)
-* [Servos](#servos)
-* [Drivetrain](#drivetrain)
-* [Logic](#logic)
-* [Variables](#variables)
-* [Timing](#timing)
+**CLICK ON IT**
+![](img/navigation.png)
+**CLICK ON IT**
 
 # Events
 * ## when program starts
