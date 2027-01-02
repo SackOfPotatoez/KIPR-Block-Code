@@ -11,11 +11,8 @@ Converts blocks into C++ code for the KISS Institute for Practical Robotics Wall
 * [Variables](#variables)
 * [Timing](#timing)
 
-<h2 style="text-align: right;">Your Level 2 Header</h2>
-
-
 # Events
-  ## when program starts
+* ## when program starts
 ![](img/events/when-program-starts.png)
 
   ## function myFunc, return integer
