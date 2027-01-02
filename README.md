@@ -14,6 +14,11 @@ Converts blocks into C++ code for the KISS Institute for Practical Robotics Wall
 # Events
 * ## when program starts
 ![](img/events/when-program-starts.png)
+~~~cpp
+int main() {
+  return 0;
+}
+~~~
 
 * ## function myFunc, return integer
 ![](img/events/function-myFunc-return-integer.png)
