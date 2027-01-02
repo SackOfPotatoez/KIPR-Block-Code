@@ -12,13 +12,33 @@ Converts blocks into C++ code for the KISS Institute for Practical Robotics Wall
 * [Timing](#timing)
 
 # Events
-![## when program starts](img/events/when-program-starts.png)
+[
 
+## when program starts
+![](img/events/when-program-starts.png)
+
+## function myFunc, return integer
 ![](img/events/create-func.png)
 
-![when program starts](img/events/when-program-starts.png)
+## call function myFunc
+![when program starts](img/events/call-function-myFunc.png)
 
-![when program starts](img/events/when-program-starts.png)
+## declare global variables
+![when program starts](img/events/declare-global-variables.png)
+
+## return
+![when program starts](img/events/return.png)
+
+## return 0
+![when program starts](img/events/return-0.png)
+
+## break
+![when program starts](img/events/break.png)
+
+## continue
+![when program starts](img/events/continue.png)
+
+]
 # Motors
 
 # Servos
