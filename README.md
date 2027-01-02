@@ -20,8 +20,6 @@ int main() {
 }
 ~~~
 starts the program. without it, nothing runs. whenever main() ends, your program ends.
-
-
 * ## function myFunc, return integer
 ![](img/events/function-myFunc-return-integer.png)
 ~~~cpp
@@ -29,7 +27,6 @@ int myFunc() {
 }
 ~~~
 creates your own function. all functions must return something (unless you picked nothing/void).
-
 
 * ## call function myFunc
 ![](img/events/call-function-myFunc.png)
